@@ -1,0 +1,29 @@
+.layer-menu{display:flex;gap:16px;border-bottom:1px solid var(--border);margin:0 0 14px;height:37px}
+.layer-menu button{display:flex;align-items:center;gap:6px;height:100%;position:relative;color:#acaeb8;font-size:12.5px;font-weight:550;white-space:nowrap}
+.layer-menu button[aria-pressed=true]{color:var(--accent)}.layer-menu button[aria-pressed=true]:after{content:'';position:absolute;bottom:-1px;height:2px;background:var(--accent);inset-inline:0}
+.layer-menu button:not([aria-pressed=true]):hover,.grade button:hover{color:white}
+.base-filter .segment{margin:12px 0 9px}.base-filter .segment button{font-size:11.5px}
+.base-filter .category{margin:0;background:none;border:0;padding:0 1px;width:auto;font-size:12px;font-weight:550;color:#d4d5dc;height:30px;max-width:calc(100% - 39px);cursor:pointer}
+.base-filter option,.base-filter optgroup{background:var(--panel);color:white}
+.base-filter .spread{margin:0 0 10px}.count-label{font-size:11px;background:#2b2c32;color:#b9bbc4;border-radius:5px;line-height:19px;padding:0 6px;font-variant-numeric:tabular-nums}
+.base-tile.asset{background:radial-gradient(ellipse at 50% 33%,#53545b 0%,#3d3e45 45%,#303137 85%);aspect-ratio:.81;border-radius:8px}
+.base-tile.asset .card-select{display:grid;grid-template-rows:minmax(0,1fr) auto;grid-template-columns:minmax(0,1fr);gap:9px;padding:8% 7% 8px}
+.base-tile.asset .card-select img{position:static;width:100%;height:100%;min-height:0;object-fit:contain;object-position:center;filter:drop-shadow(0 5px 4px #12121a40)}
+.base-tile.asset button.card-select:after{background:linear-gradient(0deg,#15161ad1,transparent 44%)}
+.base-tile .asset-icon{display:none}.base-tile .card-name{position:static;text-shadow:none;line-height:1.2;font-size:11.5px;text-align:left;letter-spacing:-.015em;display:block;white-space:normal}
+.base-tile .card-name small{display:block;font-size:10px;color:#b6b8c1;font-weight:430;margin-top:2px;letter-spacing:0}
+.base-tile .tick{bottom:7px;right:8px}.base-tile .favorite{right:2px;top:2px}
+.base-tile .favorite svg{width:14px;height:14px}
+.base-foot.library-foot{align-items:center;gap:8px;padding-block:12px}.base-foot .tool{width:34px;flex-shrink:0}
+.fit-model{display:flex;align-items:center;position:relative;gap:7px;padding:0 8px;font-size:12px;min-width:0;flex:1;border-radius:7px;background:#26272c;border:1px solid #3c3d43;height:38px}
+.fit-model svg{color:#a4a6b0}.fit-model select{flex:1;min-width:0;cursor:pointer;outline-offset:1px}.fit-model option{background:#26272c}
+.grade{margin-top:9px;display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:4px}.grade button{height:29px;border:1px solid #414249;color:#bbbdc6;background:#27282e;border-radius:5px;font-size:11px;font-weight:550}
+.grade button[aria-pressed=true]{color:var(--accent);border-color:var(--accent);background:#ff704415}
+.size-hint{color:#989aa5;font-size:11px}.fit-ends{margin-top:9px;font-size:10.5px}.fabric-editor .colors{gap:6px;margin:10px 0 2px}.fabric-editor .colors button{height:auto;aspect-ratio:1;max-height:31px}
+.fabric-editor .parameters{gap:16px}.fabric-editor .selector select{max-width:61%;font-size:12px}.fabric-editor .ac-head{height:49px}
+.view-switch.segment{margin:14px 0 1px}.outfit-rows .layer button:first-child{text-align:left;gap:8px}.outfit-rows .layer i{flex-shrink:0}
+.outfit-rows .layer .layer-size{color:#adaeb7;margin-left:auto;font-size:10px}.outfit-rows .layer.active .layer-size{color:var(--accent)}
+.outfit-rows .layer .tool{width:28px;height:28px}.outfit-rows .ac-head{height:43px}.outfit-rows .parameters{padding-bottom:15px;gap:8px}.outfit-rows .layers{gap:5px}.outfit-rows .layer{padding-block:1px}.layer-caption{font-size:11px;line-height:1.42;color:#999ba4}
+@media(max-width:1150px) and (min-width:821px){.base-tile.asset{aspect-ratio:.77}.base-tile .card-name{font-size:10.5px}.layer-menu{gap:12px}.layer-menu button{font-size:11px}.grade{gap:3px}.grade button{font-size:10.5px}.base-filter .segment button{font-size:11px}}
+@media(max-width:970px) and (min-width:821px){.layer-menu{gap:13px}.layer-menu svg,.fit-model svg{display:none}.layer-menu button{font-size:11.5px}.base-tile .card-name{font-size:10px}.base-tile.asset{aspect-ratio:.72}.base-tile .card-name small{font-size:9px}.base-tile .tick{width:11px;height:11px;right:5px;bottom:7px}.base-filter .segment button{font-size:10.5px}.base-filter .category,.fit-model{font-size:11px}.outfit-rows .layer button:first-child{font-size:11px}.fit-model{padding-inline:5px}}
+@media(max-width:820px){.base-tile.asset{aspect-ratio:.87}.base-tile .card-name,.base-filter .segment button{font-size:12px}.layer-menu{height:35px;margin-bottom:10px}.base-foot.library-foot{padding-block:9px}.base-filter .segment{margin:10px 0 6px}}

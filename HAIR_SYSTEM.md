@@ -1,0 +1,9 @@
+# Hair system
+
+`src/engine/hair.ts` calculates a head-relative frame from the shaped cage. A grid of radial intersections fitted to the scalp provides a cached root surface. The frontal edge, temples and back have distinct boundaries. The under-cap pigment interpolates into skin at the fade. Buzz cuts use this material surface, not floating cards; fades can add short crown geometry. **None** removes the groom.
+
+A deterministic seed drives guide layout. A style supplies the silhouette and path family; type supplies curl and shrinkage parameters. The generator samples curved guides, perturbs them in a local 3D frame, adds tapered primary and finer secondary surfaces, flyaways and perimeter hairs. Side locks and back paths are routed around shoulder/torso envelopes. Lower sections share torso weights while roots follow the head. The physical material combines root/mid/tip vertex pigment, varied highlights, fiber texture, normal detail and anisotropy. Cards are opaque geometry. They can be individually visible at close range; this is not a strand path tracer.
+
+Styles: layered, straight, wavy, curly, bob, crop, taper, fade, bangs, blowout, ponytail, bun, half-up, braids, cornrows, twists, locs, afro, short afro, coils, undercut, buzz. `plaits.ts` transports a cross-section along each bundle to create offset three-strand plaits, double twists, and irregular single locs. Cornrow paths track the scalp before transitioning to loose ends. These differ from the normal curtain/card paths.
+
+Settings persist separately from style. A short or tied silhouette can limit the effect of sliders such as parting, bangs or curl; the same length/type controls do not have equal visual effect across all styles. Some settings are irrelevant for a bare head or stubble-only cut. Tight bends, low density, strong head rotations and abrupt shoulder motion can expose the cap, produce isolated tips or cause intersections.

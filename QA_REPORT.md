@@ -1,0 +1,21 @@
+# Forma QA report — 2026-12-28
+
+## Method
+
+Built the Vite app and exercised production output in headless Chromium with Playwright and software WebGL. Browser automation used local asset routing, UI interaction, canvas readback and selected engine probes. No pre-existing project unit-test suite was provided. These are targeted checks rather than a guarantee of cinematic quality or of all possible parameter combinations.
+
+## Results
+
+- TypeScript project build and production bundling passed. ESLint on `src` passed; whole-repository `npm run lint` reports two existing starter `vite.config.ts` rules (`@ts-ignore`, empty catch). The template's picker plugin was not changed.
+- **Geometry:** checked all 12 built-in looks on the 163-bone rig. Full, medium, side, rear and head screenshots were inspected. Corrected crossed-foot placement, shoulder and neckline fitting, side gaps, scalp sampling, brows and the early garment silhouette. Eyelashes and brows do not follow every extreme expression perfectly.
+- **Preset anatomy and fit revision:** reproduced Ethan's jagged thigh openings after removing the outfit. The old coverage rule cut through the skin at the hems. The pelvis, thighs and shins now retain their surface under the panels. Inspected all 12 presets in fitted outfits and base layers, including side and back views. Checked for missing lower-body indices and nonfinite positions, weights and joint transforms, sampled each motion, and checked a GLB round trip after removing Ethan's outfit. These are sampled checks, not proof of zero intersections at every slider and pose combination.
+- **Motion:** exercised Idle, Walk, Run, Turn, Crouch, the timeline and expression morph states. Inspected sampled poses and adjusted stance, counter-swing, foot trajectories and turn stepping. Walk/run preview is stationary in the viewport and uses root travel in exported clips. Foot contact and collision are approximate rather than verified slip-free.
+- **Clothing:** rendered 24 individual assets plus fitted outfits. Checked material switching, tops, jackets, waistbands, legs, skirt pleats, shoes and accessories. Changes included collar and sleeve shaping, trim, underlayer contact, cuffs and the wrist attachment. Fine clipping and some repeated panel silhouettes remain. No full fabric-by-pose test matrix was run.
+- **Hair:** rendered the 12 types on one cut, and the cut library. Iterated on parting, scalp boundaries, short cuts, curl paths and the distinction between plaits, twists and locs. Hair can still show individual cards, gaps, overlap or flyaway artifacts.
+- **Persistence:** changed height from 172 to 182, undid and redid it. Changed the top to Classic tee/Wool, hair to Bob/2B, saved a named project, switched to another character, reopened the save and verified height, hair, character and fabric. Downloaded a JSON project. A transient-toast locator was not a reliable assertion for file import.
+- **Interchange:** the initial validator run found invalid skeleton root references, over-range vertex color and joint influences on zero weights. The portable export step now remaps those. With all five clips the default GLB (27,432,192 bytes) and embedded glTF (36,533,097 bytes) each passed a clean GLTFLoader scene import and the Khronos glTF validator with **0 errors, 0 warnings**. The application checks each 3D file before initiating its download. Third-party DCC playback and every optional combination were not verified.
+- **Performance:** software WebGL took roughly 6–10 seconds to prepare the initial character in the test container. An intermediate moving preview used about 58k triangles instead of about 259k at full detail. Later changes alter counts. No hardware GPU frame-rate guarantee. Rebuilding a complex look and high-density hair on the main thread can stall interaction.
+
+## Captured evidence
+
+In the repository's `qa/` directory: `m3-full.png`, `m3-medium.png`, `m3-face.png`, `m3-side.png`, `m3-rear.png`, `m3-man.png`, `looks.jpg`, `ik.jpg`, `expression.jpg`, `types.jpg`, `hairs.jpg`, `worn.jpg`, `clothes.jpg`, `clothing-studio.png`, `hair-studio.png`. Contact sheets and older files record successive iterations; not every screenshot represents the final revision. Portrait thumbnails are illustrative and separate from these runtime renders.

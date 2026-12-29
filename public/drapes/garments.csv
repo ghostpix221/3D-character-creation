@@ -1,0 +1,60 @@
+Garment,Category,Fabric,Form,Panel shift after 0.6 s (mm RMS),All-node drape (mm RMS),Max gust response on main mesh (mm RMS),Peak gust speed (m/s),Speed after 1.7 s (m/s),Peak offset in motion samples (mm),Peak mean tension strain (%)
+Rib tank,Tops,Cotton,F,13.053,13.39,15.356,0.134,0,25.805,3.884
+Classic tee,Tops,Cotton,M,29.351,30.397,38.641,0.241,0,88.471,6.861
+Straight jeans,Bottoms,Denim,F,25.258,29.412,10.651,0.07,0,55.892,6.702
+Hoodie,Outerwear,Cotton,M,30.916,32.695,43.449,0.26,0.002,101.188,6.102
+Oxford shirt,Tops,Cotton,F,25.759,28.174,36.168,0.241,0.004,87.299,7.149
+Moto jacket,Outerwear,Leather,M,25.33,27.248,9.041,0.052,0.005,86.67,5.174
+Trousers,Bottoms,Wool,F,27.919,32.424,13.697,0.095,0,59.406,6.608
+Pleat skirt,Bottoms,Satin,F,45.516,45.396,125.096,0.577,0.003,423.812,10.751
+Midi dress,Dresses,Silk,F,41.657,35.054,248.442,0.932,0.009,466.104,7.688
+Denim shorts,Bottoms,Denim,M,13.914,15.235,7.747,0.055,0,42.123,7.612
+Blouse,Tops,Chiffon,F,29.428,31.529,57.976,0.587,0.001,95.578,8.269
+Sweater,Tops,Wool,M,24.571,25.474,13.114,0.079,0,83.284,7.297
+Overcoat,Outerwear,Wool,F,37.396,36.09,22.598,0.111,0.001,199.056,6.35
+Sports top,Sportswear,Jersey,M,13.774,14.069,14.413,0.122,0,30.398,3.648
+Cycle shorts,Sportswear,Jersey,F,9.266,10.172,7.869,0.078,0,27.034,7.14
+Track pants,Sportswear,Jersey,F,30.343,35.379,25.814,0.211,0.001,58.616,7.202
+Slip dress,Dresses,Satin,F,42.232,35.345,128.058,0.458,0.006,429.695,8.552
+Lace top,Underwear,Lace,F,13.285,13.64,18.356,0.183,0,24.739,3.994
+Boyshorts,Underwear,Jersey,F,8.727,9.443,8.22,0.08,0,25.992,9.602
+Everyday bra,Underwear,Cotton,F,7.914,7.958,10.709,0.093,0,20.509,6.426
+Classic briefs,Underwear,Cotton,F,7.792,7.817,9.907,0.088,0,26.847,8.355
+Racerback bra,Underwear,Performance,F,7.765,7.795,10.146,0.084,0,22.008,5.025
+Studio shorts,Underwear,Performance,F,9.596,9.627,9.298,0.079,0,27.453,7.087
+Rib bralette,Underwear,Rib knit,F,7.949,7.958,7.458,0.058,0.001,20.538,5.868
+Rib boyshorts,Underwear,Rib knit,F,9.038,9.063,7.239,0.056,0,29.523,9.346
+Seamless bra,Underwear,Microfiber,F,8.184,8.204,12.732,0.118,0,21.603,6.252
+Seamless briefs,Underwear,Microfiber,F,8.146,8.18,12.097,0.118,0,24.69,8.087
+Lace bra,Underwear,Lace,F,7.864,7.892,12.552,0.132,0,20.759,6.209
+Lace briefs,Underwear,Microfiber,F,7.893,7.92,11.738,0.112,0,27.382,7.777
+Satin camisole,Underwear,Satin,F,19.032,19.117,36.937,0.262,0.001,73.143,7.414
+Satin shorts,Underwear,Satin,F,16.246,16.265,24.64,0.218,0,45.729,6.773
+Rib bodysuit,Underwear,Rib knit,F,7.423,7.492,6.367,0.048,0,33.331,5.767
+Satin bodysuit,Underwear,Satin,F,7.521,7.628,11.611,0.109,0,26.178,5.165
+Sculpt bodysuit,Underwear,Power knit,F,7.34,7.403,5.799,0.043,0.002,27.275,5.889
+Shaping shorts,Underwear,Power knit,F,9.296,9.324,6.007,0.045,0,25.294,6.318
+Contour briefs,Underwear,Power knit,F,7.078,7.119,5.293,0.041,0,29.659,6.948
+Wrap bralette,Underwear,Jersey,F,7.721,7.755,10.481,0.089,0,25.158,4.519
+Lace boyshorts,Underwear,Lace,F,8.715,8.748,12.272,0.134,0,29.737,8.893
+Cotton cami,Underwear,Cotton,F,10.603,10.613,12.5,0.1,0,22.269,3.568
+Lace camisole,Underwear,Silk,F,17.688,17.775,42.232,0.378,0.001,71.527,8.446
+Seamless cami,Underwear,Microfiber,F,11.562,11.552,15.039,0.128,0,24.827,3.743
+Satin bra,Underwear,Satin,F,8.705,8.742,13.099,0.122,0,21.243,6.86
+Satin briefs,Underwear,Satin,F,8.028,8.069,11.879,0.118,0,23.504,7.626
+Smooth body,Underwear,Microfiber,F,8,8.093,11.683,0.11,0,25.702,5.936
+Rib undershirt,Underwear,Rib knit,M,10.874,10.848,8.007,0.061,0.001,32.927,3.389
+Cotton briefs,Underwear,Cotton,M,7.664,7.685,9.915,0.089,0,30.269,8.948
+Woven boxers,Underwear,Pinstripe,M,16.097,16.139,22.935,0.175,0,47.433,6.286
+Boxer briefs,Underwear,Jersey,M,9.572,9.602,9.865,0.084,0,33.009,7.636
+Crew undershirt,Underwear,Cotton,M,16.49,16.97,16.086,0.123,0.001,42.2,6.09
+V-neck tee,Underwear,Jersey,M,18.036,18.09,16.78,0.123,0.002,43.327,5.312
+Compression tee,Underwear,Performance,M,16.872,16.926,15.398,0.113,0.004,40.394,5.316
+Compression shorts,Underwear,Performance,M,9.957,10.117,9.34,0.079,0,31.221,6.033
+Thermal crew,Underwear,Waffle knit,M,16.279,16.828,8.85,0.07,0.001,46.301,4.09
+Thermal pants,Underwear,Waffle knit,M,10.65,10.905,5.603,0.042,0,40.366,5.109
+Thermal Henley,Underwear,Merino,M,16.754,17.306,13.366,0.099,0.001,44.658,4.171
+Seamless tank,Underwear,Microfiber,M,10.789,10.768,14.632,0.128,0.001,23.933,3.595
+Seamless trunks,Underwear,Microfiber,M,8.907,8.943,12.26,0.119,0,26.904,9.286
+Satin boxers,Underwear,Satin,M,16.24,16.231,25.792,0.22,0,46.209,6.015
+Sport briefs,Underwear,Performance,M,7.275,7.304,9.269,0.078,0,27.455,9.436

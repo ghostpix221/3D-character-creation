@@ -1,0 +1,21 @@
+.wardrobe-count.count-label{display:inline-block;margin-left:8px;vertical-align:2px;letter-spacing:0;font-weight:500}
+.wardrobe-tabs.layer-menu{gap:0;justify-content:space-between;margin-bottom:12px}
+.wardrobe-tabs.layer-menu button{font-size:12px;gap:5px}
+.wardrobe-filters .segment{margin:11px 0 9px;height:32px}
+.wardrobe-picks{display:grid;grid-template-columns:1.08fr 1fr;gap:7px;margin-bottom:14px}
+.wardrobe-picks .category{margin:0;padding:0 6px;height:32px;min-width:0;font-size:11.5px;color:#d8d9df;letter-spacing:-.015em}
+.wardrobe-picks .category:hover{background:#28292f}.wardrobe-picks option,.wardrobe-picks optgroup{color:white;background:var(--panel)}
+.wardrobe-tile.asset{background:radial-gradient(ellipse at 48% 40%,#5c5b5f,#3c3d41 70%,#333338);aspect-ratio:.813}
+.wardrobe-tile.asset .asset-icon{display:none}
+.wardrobe-tile.asset img{inset:10% 8% 23%;height:67%;width:84%;object-fit:contain;object-position:center;filter:drop-shadow(0 5px 4px #08090e53)}
+.wardrobe-tile.asset button.card-select:after{background:linear-gradient(0deg,#101115bf,transparent 32%)}
+.wardrobe-tile.asset .card-name{inset:auto 7px 9px 9px;line-height:1.17;font-size:11.5px;letter-spacing:-.02em;text-align:left;pointer-events:none}
+.wardrobe-tile.chosen .card-name{right:23px}.wardrobe-tile.asset .tick{height:13px;width:13px;right:7px;bottom:9px}.wardrobe-tile .tick svg{width:10px;height:10px}
+.wardrobe-tile.asset .favorite{top:3px;right:3px}.wardrobe-tile .favorite svg{width:14px;height:14px}
+.wardrobe-tile .set-count{display:flex;gap:3px;align-items:center;position:absolute;left:7px;top:7px;padding:2px 5px;border-radius:5px;background:#1a1b20a8;font-weight:550;font-size:10px;line-height:1.33}
+.look-tile.asset{aspect-ratio:.681}.look-tile.asset img{inset:6% 7% 28%;height:66%;width:86%}
+.look-tile.asset small{display:block;letter-spacing:0;color:#bdbec7;margin-top:3px;font-size:10px;font-weight:450}
+@media(max-width:1300px) and (min-width:821px){.wardrobe-tabs.layer-menu button{font-size:11px;gap:3px}.wardrobe-tabs.layer-menu svg{height:12px;width:12px}.wardrobe-tile.asset .card-name{font-size:10.5px;left:7px}.wardrobe-picks .category{font-size:11px;padding:0 4px}}
+@media(max-width:1080px) and (min-width:821px){.wardrobe-tabs.layer-menu svg{display:none}.wardrobe-picks{gap:5px}.wardrobe-tile.asset .card-name{font-size:10px}.look-tile.asset small{font-size:9px}}
+@media(max-width:820px){.wardrobe-tile.asset .card-name{font-size:12px}.wardrobe-tabs.layer-menu svg{display:inline-flex}.wardrobe-picks .category{font-size:12px}}
+@media(max-height:640px){.wardrobe-filters .segment{margin:7px 0}.wardrobe-tabs.layer-menu{height:31px;margin-bottom:8px}.wardrobe-picks{margin-bottom:8px}}

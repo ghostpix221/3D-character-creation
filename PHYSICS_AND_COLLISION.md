@@ -1,0 +1,20 @@
+# Physics and collision
+
+**Character → Physics → Solver** defaults to Jolt Physics via the official `jolt-physics` WebAssembly package. The animation drives 16 capsule colliders and 15 skinned attachment points in metres. Six-degree-of-freedom constraints connect the points to dynamic masses. Their motion deforms the fitted skin and feeds the garment attachment and contact surfaces. The skeleton stays under animation control. **Colliders** shows the capsules in teal and the masses in orange; **Impulse** tests the response without changing the pose. Projects save the solver choice, not the overlay or transient forces. The built-in solver is selectable and also runs if WebAssembly fails to load. License: `public/data/jolt-license.txt`.
+
+**Booboink** in the same solver menu runs SlimeCodex's paired springs on the chest and hips, with soft contact, a delayed follower and volume-preserving squash. Animated landmarks supply acceleration and tilt. Use **Impulse** or, in Orbit mode, **Drag test** with one or two pointers. The other regions keep their built-in response. Skin and fitted cloth share the deformation. Source and MIT notice: `public/data/booboink-license.txt`.
+
+**Clothing → Fabric lab** isolates the selected garment on a fitting form. Pause, step or reset the drape, change material or quality, and apply a gust with Stationary selected to see movement without bone animation. The strain overlay shows compression in blue and tension in orange. Exiting restores the character, camera and motion. Material and fit edits remain in the outfit.
+
+## Garment solver
+
+- `cloth/panels.ts` samples visible pattern vertices, welds shared points and records interpolation weights for the remaining fabric, lining, turned edges, seams and hardware. `cloth.ts` transfers the solution from world metres back to those same skinned meshes using inverse joint blends. Hair retains its separate guide chains in `simulation.ts`.
+- `cloth/xpbd.ts` integrates inertia, gravity, damping and wind. Each substep accumulates XPBD multipliers for warp/weft, shear, curvature and long-range tension. Fitted attachments and bounded motion keep shoulder seams, cuffs and waistbands in place. Mass depends on patch area and surface density. The settings in `clothMaterial.ts` are virtual presets, not calibrated textile measurements.
+- `cloth/contact.ts` hashes the posed, unmasked body surface and the fabric nodes. It resolves skin and floor contact, relative friction, non-neighbour pairs within folds and ordered contacts between visible layers. `cloth/lap.ts` keeps skirt loops around both legs when the knees bend. Hidden clothing slots are not simulated.
+- Fast, Balanced and High target 60, 90 and 120 substeps per simulated second with 3, 5 and 7 solver passes. High samples the full panel grid. Auto adapts to hardware and observed cost. There are at most eight substeps per frame. Constraints run on the CPU. WebGL handles rendering, skinning and sub-grid crease shading driven by measured compression. Software rendering and high resolutions can run slower than real time.
+
+## Validation and limits
+
+`public/drapes/garments.csv` records 59 garment tests on Fast: each had a stationary drop and gust, followed by separate samples at 14 phases of each of nine motions. The stationary test compares the actual panel position arrays, not bone transforms. All 59 moved in response to the gust. `materials.csv` compares 18 profiles on one skirt with the same gust after one second of settling. The lab includes rendered stills and fixed-step videos for silk, cotton, satin and denim.
+
+Checks for finite vertices, reset and independent motion do not prove intersection-free draping. Contacts are discrete and sampled, not continuous triangle collision. Very fast movement, tight layers and extreme bends can clip or separate locally. Trim follows its panel rather than simulating each thread. Pose-only GLB/glTF retains the outfit's current drape; animated files use fitted meshes and skeletal clips, not a baked cloth cache. Projects store settings, not transient velocities.
